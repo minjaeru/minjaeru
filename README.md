@@ -3,5 +3,5 @@
 
 <!--START_SECTION:weather:moscow-->
 Currently in **Moscow** (RU), the weather is: **1.5°C** (feels like **-2.0°C**), ***overcast clouds***<br/>
-On *December 30, 2026*, the *sun rises* at 🌅**08:59** and *sets* at 🌇**16:04**.
+On *December 31, 2026*, the *sun rises* at 🌅**08:59** and *sets* at 🌇**16:05**.
 <!--END_SECTION:weather-->
